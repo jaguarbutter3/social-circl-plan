@@ -1,1 +1,1 @@
-# slidev-template
+# social-circl-plan
