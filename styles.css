@@ -1,0 +1,4 @@
+/* seriphテーマの line-height 上書きを無効化 */
+.slidev-layout p {
+  line-height: unset;
+}
