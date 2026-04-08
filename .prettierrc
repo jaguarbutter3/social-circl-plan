@@ -1,6 +1,18 @@
 {
-  "semi": true,
+  "semi": false,
   "singleQuote": true,
+  "printWidth": 60,
   "tabWidth": 2,
-  "printWidth": 100
+  "trailingComma": "none",
+  "proseWrap": "preserve",
+  "embeddedLanguageFormatting": "auto",
+  "overrides": [
+    {
+      "files": ["slides.md", "pages/*.md"],
+      "options": {
+        "parser": "slidev",
+        "plugins": ["prettier-plugin-slidev"]
+      }
+    }
+  ]
 }
